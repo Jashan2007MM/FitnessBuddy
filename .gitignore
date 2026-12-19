@@ -63,6 +63,58 @@ vcpkg_installed/
 # debug information files
 *.dwo
 
+
+# ==============================
+# Qt generated and user files
+# ==============================
+*.user
+*.pro.user
+*.qmlc
+*.jsc
+.qt/
+.qmake.stash
+
+# ==============================
+# SQLite databases
+# ==============================
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+*.db-wal
+*.db-shm
+
+# ==============================
+# Credentials and sensitive files
+# ==============================
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+secrets.json
+passwords.txt
+
+# ==============================
+# IDE files
+# ==============================
+.vscode/
+.idea/
+
+# ==============================
+# macOS and Windows
+# ==============================
+.DS_Store
+Thumbs.db
+
+# ==============================
+# Personal backups
+# ==============================
+backups/
+private/
+
+
 # test output & cache
 Testing/
 .cache/
