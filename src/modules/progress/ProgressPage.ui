@@ -1,0 +1,269 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>ProgressPage</class>
+<widget class="QWidget" name="ProgressPage">
+<property name="geometry"><rect><x>0</x><y>0</y><width>900</width><height>640</height></rect></property>
+<layout class="QVBoxLayout" name="layout350">
+<property name="spacing"><number>10</number></property>
+<property name="leftMargin"><number>0</number></property>
+<property name="topMargin"><number>20</number></property>
+<property name="rightMargin"><number>0</number></property>
+<property name="bottomMargin"><number>0</number></property>
+<item><layout class="QHBoxLayout" name="layout348">
+<property name="spacing"><number>8</number></property>
+<property name="leftMargin"><number>24</number></property>
+<property name="topMargin"><number>0</number></property>
+<property name="rightMargin"><number>24</number></property>
+<property name="bottomMargin"><number>0</number></property>
+<item><layout class="QVBoxLayout" name="layout347">
+<property name="spacing"><number>2</number></property>
+<property name="leftMargin"><number>0</number></property>
+<property name="topMargin"><number>0</number></property>
+<property name="rightMargin"><number>0</number></property>
+<property name="bottomMargin"><number>0</number></property>
+<item><widget class="QLabel" name="qLabel345">
+<property name="text"><string>Progress</string></property>
+<property name="role" stdset="0"><string>title</string></property>
+</widget></item>
+<item><widget class="QLabel" name="qLabel346">
+<property name="text"><string>Your weight history and how you're trending.</string></property>
+<property name="role" stdset="0"><string>subtitle</string></property>
+</widget></item>
+</layout></item>
+<item><spacer name="spacer351"><property name="orientation"><enum>Qt::Horizontal</enum></property><property name="sizeHint" stdset="0"><size><width>40</width><height>20</height></size></property></spacer></item>
+<item alignment="Qt::AlignTop"><widget class="QPushButton" name="range7">
+<property name="text"><string>7 days</string></property>
+<property name="checkable"><bool>true</bool></property>
+<property name="variant" stdset="0"><string>chip</string></property>
+</widget></item>
+<item alignment="Qt::AlignTop"><widget class="QPushButton" name="range30">
+<property name="text"><string>30 days</string></property>
+<property name="checkable"><bool>true</bool></property>
+<property name="variant" stdset="0"><string>chip</string></property>
+</widget></item>
+<item alignment="Qt::AlignTop"><widget class="QPushButton" name="range90">
+<property name="text"><string>90 days</string></property>
+<property name="checkable"><bool>true</bool></property>
+<property name="variant" stdset="0"><string>chip</string></property>
+</widget></item>
+<item alignment="Qt::AlignTop"><widget class="QPushButton" name="rangeAll">
+<property name="text"><string>All</string></property>
+<property name="checkable"><bool>true</bool></property>
+<property name="variant" stdset="0"><string>chip</string></property>
+</widget></item>
+</layout></item>
+<item><widget class="QScrollArea" name="scroll">
+<property name="widgetResizable"><bool>true</bool></property>
+<property name="frameShape"><enum>QFrame::NoFrame</enum></property>
+<property name="horizontalScrollBarPolicy"><enum>Qt::ScrollBarAlwaysOff</enum></property>
+<widget class="QWidget" name="scrollContent">
+<layout class="QVBoxLayout" name="layout349">
+<property name="spacing"><number>14</number></property>
+<property name="leftMargin"><number>24</number></property>
+<property name="topMargin"><number>4</number></property>
+<property name="rightMargin"><number>24</number></property>
+<property name="bottomMargin"><number>24</number></property>
+<item><widget class="ResponsiveGrid" name="statsGrid">
+<property name="minItemWidth"><number>220</number></property>
+<property name="gap"><number>14</number></property>
+<widget class="StatCard" name="startCard">
+</widget>
+<widget class="StatCard" name="currentCard">
+</widget>
+<widget class="StatCard" name="changeCard">
+</widget>
+<widget class="StatCard" name="goalCard">
+</widget>
+</widget></item>
+<item><widget class="ResponsiveGrid" name="mainGrid">
+<property name="minItemWidth"><number>440</number></property>
+<property name="gap"><number>14</number></property>
+<widget class="Card" name="chartCard">
+<property name="gridSpan" stdset="0"><number>0</number></property>
+<layout class="QVBoxLayout" name="layout327">
+<property name="spacing"><number>10</number></property>
+<property name="leftMargin"><number>16</number></property>
+<property name="topMargin"><number>14</number></property>
+<property name="rightMargin"><number>16</number></property>
+<property name="bottomMargin"><number>16</number></property>
+<item><layout class="QHBoxLayout" name="layout326">
+<property name="spacing"><number>8</number></property>
+<property name="leftMargin"><number>0</number></property>
+<property name="topMargin"><number>0</number></property>
+<property name="rightMargin"><number>0</number></property>
+<property name="bottomMargin"><number>0</number></property>
+<item><widget class="QLabel" name="qLabel325">
+<property name="text"><string>Weight history</string></property>
+<property name="role" stdset="0"><string>h2</string></property>
+</widget></item>
+<item><spacer name="spacer352"><property name="orientation"><enum>Qt::Horizontal</enum></property><property name="sizeHint" stdset="0"><size><width>40</width><height>20</height></size></property></spacer></item>
+</layout></item>
+<item><widget class="LineChart" name="weightChart">
+<property name="minimumSize"><size><width>0</width><height>290</height></size></property>
+</widget></item>
+<item><widget class="EmptyState" name="chartEmpty">
+</widget></item>
+</layout>
+</widget>
+<widget class="Card" name="logCard">
+<layout class="QVBoxLayout" name="layout338">
+<property name="spacing"><number>10</number></property>
+<property name="leftMargin"><number>16</number></property>
+<property name="topMargin"><number>14</number></property>
+<property name="rightMargin"><number>16</number></property>
+<property name="bottomMargin"><number>16</number></property>
+<item><layout class="QHBoxLayout" name="layout337">
+<property name="spacing"><number>8</number></property>
+<property name="leftMargin"><number>0</number></property>
+<property name="topMargin"><number>0</number></property>
+<property name="rightMargin"><number>0</number></property>
+<property name="bottomMargin"><number>0</number></property>
+<item><widget class="QLabel" name="qLabel336">
+<property name="text"><string>Log your weight</string></property>
+<property name="role" stdset="0"><string>h2</string></property>
+</widget></item>
+<item><spacer name="spacer353"><property name="orientation"><enum>Qt::Horizontal</enum></property><property name="sizeHint" stdset="0"><size><width>40</width><height>20</height></size></property></spacer></item>
+</layout></item>
+<item><layout class="QHBoxLayout" name="layout332">
+<property name="spacing"><number>12</number></property>
+<property name="leftMargin"><number>0</number></property>
+<property name="topMargin"><number>0</number></property>
+<property name="rightMargin"><number>0</number></property>
+<property name="bottomMargin"><number>0</number></property>
+<item><layout class="QVBoxLayout" name="layout329">
+<property name="spacing"><number>4</number></property>
+<property name="leftMargin"><number>0</number></property>
+<property name="topMargin"><number>0</number></property>
+<property name="rightMargin"><number>0</number></property>
+<property name="bottomMargin"><number>0</number></property>
+<item><widget class="QLabel" name="qLabel328">
+<property name="text"><string>Date</string></property>
+<property name="role" stdset="0"><string>small</string></property>
+</widget></item>
+<item><widget class="QDateEdit" name="dateEdit">
+<property name="calendarPopup"><bool>true</bool></property>
+<property name="displayFormat"><string>dd MMM yyyy</string></property>
+</widget></item>
+</layout></item>
+<item><layout class="QVBoxLayout" name="layout331">
+<property name="spacing"><number>4</number></property>
+<property name="leftMargin"><number>0</number></property>
+<property name="topMargin"><number>0</number></property>
+<property name="rightMargin"><number>0</number></property>
+<property name="bottomMargin"><number>0</number></property>
+<item><widget class="QLabel" name="qLabel330">
+<property name="text"><string>Weight</string></property>
+<property name="role" stdset="0"><string>small</string></property>
+</widget></item>
+<item><widget class="QDoubleSpinBox" name="weightSpin">
+<property name="minimum"><double>20.0</double></property>
+<property name="maximum"><double>400.0</double></property>
+<property name="value"><double>70.0</double></property>
+<property name="decimals"><number>1</number></property>
+<property name="singleStep"><double>0.1</double></property>
+<property name="suffix"><string> kg</string></property>
+</widget></item>
+</layout></item>
+</layout></item>
+<item><layout class="QVBoxLayout" name="layout334">
+<property name="spacing"><number>4</number></property>
+<property name="leftMargin"><number>0</number></property>
+<property name="topMargin"><number>0</number></property>
+<property name="rightMargin"><number>0</number></property>
+<property name="bottomMargin"><number>0</number></property>
+<item><widget class="QLabel" name="qLabel333">
+<property name="text"><string>Note (optional)</string></property>
+<property name="role" stdset="0"><string>small</string></property>
+</widget></item>
+<item><widget class="QLineEdit" name="noteEdit">
+<property name="placeholderText"><string>e.g. after a long run</string></property>
+<property name="maxLength"><number>120</number></property>
+</widget></item>
+</layout></item>
+<item><widget class="QLabel" name="formError">
+<property name="text"><string></string></property>
+<property name="visible"><bool>false</bool></property>
+<property name="wordWrap"><bool>true</bool></property>
+<property name="role" stdset="0"><string>error</string></property>
+</widget></item>
+<item><widget class="QPushButton" name="saveButton">
+<property name="text"><string>Save entry</string></property>
+<property name="minimumSize"><size><width>0</width><height>42</height></size></property>
+<property name="variant" stdset="0"><string>primary</string></property>
+</widget></item>
+<item><widget class="QLabel" name="qLabel335">
+<property name="text"><string>Logging the same date again replaces that day's entry.</string></property>
+<property name="wordWrap"><bool>true</bool></property>
+<property name="role" stdset="0"><string>small</string></property>
+</widget></item>
+</layout>
+</widget>
+<widget class="Card" name="calorieCard">
+<layout class="QVBoxLayout" name="layout341">
+<property name="spacing"><number>10</number></property>
+<property name="leftMargin"><number>16</number></property>
+<property name="topMargin"><number>14</number></property>
+<property name="rightMargin"><number>16</number></property>
+<property name="bottomMargin"><number>16</number></property>
+<item><layout class="QHBoxLayout" name="layout340">
+<property name="spacing"><number>8</number></property>
+<property name="leftMargin"><number>0</number></property>
+<property name="topMargin"><number>0</number></property>
+<property name="rightMargin"><number>0</number></property>
+<property name="bottomMargin"><number>0</number></property>
+<item><widget class="QLabel" name="qLabel339">
+<property name="text"><string>Calories - last 14 days</string></property>
+<property name="role" stdset="0"><string>h2</string></property>
+</widget></item>
+<item><spacer name="spacer354"><property name="orientation"><enum>Qt::Horizontal</enum></property><property name="sizeHint" stdset="0"><size><width>40</width><height>20</height></size></property></spacer></item>
+</layout></item>
+<item><widget class="BarChart" name="calorieChart">
+<property name="minimumSize"><size><width>0</width><height>230</height></size></property>
+</widget></item>
+</layout>
+</widget>
+<widget class="Card" name="entriesCard">
+<property name="gridSpan" stdset="0"><number>0</number></property>
+<layout class="QVBoxLayout" name="layout344">
+<property name="spacing"><number>10</number></property>
+<property name="leftMargin"><number>16</number></property>
+<property name="topMargin"><number>14</number></property>
+<property name="rightMargin"><number>16</number></property>
+<property name="bottomMargin"><number>16</number></property>
+<item><layout class="QHBoxLayout" name="layout343">
+<property name="spacing"><number>8</number></property>
+<property name="leftMargin"><number>0</number></property>
+<property name="topMargin"><number>0</number></property>
+<property name="rightMargin"><number>0</number></property>
+<property name="bottomMargin"><number>0</number></property>
+<item><widget class="QLabel" name="qLabel342">
+<property name="text"><string>All entries</string></property>
+<property name="role" stdset="0"><string>h2</string></property>
+</widget></item>
+<item><spacer name="spacer355"><property name="orientation"><enum>Qt::Horizontal</enum></property><property name="sizeHint" stdset="0"><size><width>40</width><height>20</height></size></property></spacer></item>
+</layout></item>
+<item><widget class="QTableWidget" name="entriesTable">
+<property name="minimumSize"><size><width>0</width><height>260</height></size></property>
+</widget></item>
+<item><widget class="EmptyState" name="entriesEmpty">
+</widget></item>
+</layout>
+</widget>
+</widget></item>
+<item><spacer name="spacer356"><property name="orientation"><enum>Qt::Vertical</enum></property><property name="sizeHint" stdset="0"><size><width>20</width><height>40</height></size></property></spacer></item>
+</layout>
+</widget>
+</widget></item>
+</layout>
+</widget>
+ <customwidgets>
+<customwidget><class>BarChart</class><extends>QWidget</extends><header>ui/components/BarChart.h</header></customwidget>
+<customwidget><class>Card</class><extends>QFrame</extends><header>ui/components/Card.h</header><container>1</container></customwidget>
+<customwidget><class>EmptyState</class><extends>QWidget</extends><header>ui/components/Card.h</header></customwidget>
+<customwidget><class>LineChart</class><extends>QWidget</extends><header>ui/components/LineChart.h</header></customwidget>
+<customwidget><class>ResponsiveGrid</class><extends>QWidget</extends><header>ui/components/ResponsiveGrid.h</header><container>1</container></customwidget>
+<customwidget><class>StatCard</class><extends>QFrame</extends><header>ui/components/Card.h</header><container>1</container></customwidget>
+</customwidgets>
+ <resources/>
+ <connections/>
+</ui>

@@ -1,0 +1,303 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>BmiPage</class>
+<widget class="QWidget" name="BmiPage">
+<property name="geometry"><rect><x>0</x><y>0</y><width>900</width><height>640</height></rect></property>
+<layout class="QVBoxLayout" name="layout180">
+<property name="spacing"><number>10</number></property>
+<property name="leftMargin"><number>0</number></property>
+<property name="topMargin"><number>20</number></property>
+<property name="rightMargin"><number>0</number></property>
+<property name="bottomMargin"><number>0</number></property>
+<item><layout class="QHBoxLayout" name="layout178">
+<property name="spacing"><number>8</number></property>
+<property name="leftMargin"><number>24</number></property>
+<property name="topMargin"><number>0</number></property>
+<property name="rightMargin"><number>24</number></property>
+<property name="bottomMargin"><number>0</number></property>
+<item><layout class="QVBoxLayout" name="layout177">
+<property name="spacing"><number>2</number></property>
+<property name="leftMargin"><number>0</number></property>
+<property name="topMargin"><number>0</number></property>
+<property name="rightMargin"><number>0</number></property>
+<property name="bottomMargin"><number>0</number></property>
+<item><widget class="QLabel" name="qLabel175">
+<property name="text"><string>BMI Calculator</string></property>
+<property name="role" stdset="0"><string>title</string></property>
+</widget></item>
+<item><widget class="QLabel" name="qLabel176">
+<property name="text"><string>Check your body mass index and see how it changes.</string></property>
+<property name="role" stdset="0"><string>subtitle</string></property>
+</widget></item>
+</layout></item>
+<item><spacer name="spacer181"><property name="orientation"><enum>Qt::Horizontal</enum></property><property name="sizeHint" stdset="0"><size><width>40</width><height>20</height></size></property></spacer></item>
+</layout></item>
+<item><widget class="QScrollArea" name="scroll">
+<property name="widgetResizable"><bool>true</bool></property>
+<property name="frameShape"><enum>QFrame::NoFrame</enum></property>
+<property name="horizontalScrollBarPolicy"><enum>Qt::ScrollBarAlwaysOff</enum></property>
+<widget class="QWidget" name="scrollContent">
+<layout class="QVBoxLayout" name="layout179">
+<property name="spacing"><number>14</number></property>
+<property name="leftMargin"><number>24</number></property>
+<property name="topMargin"><number>4</number></property>
+<property name="rightMargin"><number>24</number></property>
+<property name="bottomMargin"><number>24</number></property>
+<item><widget class="ResponsiveGrid" name="mainGrid">
+<property name="minItemWidth"><number>430</number></property>
+<property name="gap"><number>14</number></property>
+<widget class="Card" name="inputCard">
+<layout class="QVBoxLayout" name="layout153">
+<property name="spacing"><number>10</number></property>
+<property name="leftMargin"><number>16</number></property>
+<property name="topMargin"><number>14</number></property>
+<property name="rightMargin"><number>16</number></property>
+<property name="bottomMargin"><number>16</number></property>
+<item><layout class="QHBoxLayout" name="layout152">
+<property name="spacing"><number>8</number></property>
+<property name="leftMargin"><number>0</number></property>
+<property name="topMargin"><number>0</number></property>
+<property name="rightMargin"><number>0</number></property>
+<property name="bottomMargin"><number>0</number></property>
+<item><widget class="QLabel" name="qLabel151">
+<property name="text"><string>Your measurements</string></property>
+<property name="role" stdset="0"><string>h2</string></property>
+</widget></item>
+<item><spacer name="spacer182"><property name="orientation"><enum>Qt::Horizontal</enum></property><property name="sizeHint" stdset="0"><size><width>40</width><height>20</height></size></property></spacer></item>
+</layout></item>
+<item><layout class="QVBoxLayout" name="layout147">
+<property name="spacing"><number>4</number></property>
+<property name="leftMargin"><number>0</number></property>
+<property name="topMargin"><number>0</number></property>
+<property name="rightMargin"><number>0</number></property>
+<property name="bottomMargin"><number>0</number></property>
+<item><widget class="QLabel" name="qLabel146">
+<property name="text"><string>Height</string></property>
+<property name="role" stdset="0"><string>small</string></property>
+</widget></item>
+<item><widget class="QDoubleSpinBox" name="heightSpin">
+<property name="minimum"><double>80.0</double></property>
+<property name="maximum"><double>250.0</double></property>
+<property name="value"><double>170.0</double></property>
+<property name="decimals"><number>1</number></property>
+<property name="singleStep"><double>0.5</double></property>
+<property name="suffix"><string> cm</string></property>
+</widget></item>
+</layout></item>
+<item><layout class="QVBoxLayout" name="layout149">
+<property name="spacing"><number>4</number></property>
+<property name="leftMargin"><number>0</number></property>
+<property name="topMargin"><number>0</number></property>
+<property name="rightMargin"><number>0</number></property>
+<property name="bottomMargin"><number>0</number></property>
+<item><widget class="QLabel" name="qLabel148">
+<property name="text"><string>Weight</string></property>
+<property name="role" stdset="0"><string>small</string></property>
+</widget></item>
+<item><widget class="QDoubleSpinBox" name="weightSpin">
+<property name="minimum"><double>20.0</double></property>
+<property name="maximum"><double>400.0</double></property>
+<property name="value"><double>70.0</double></property>
+<property name="decimals"><number>1</number></property>
+<property name="singleStep"><double>0.1</double></property>
+<property name="suffix"><string> kg</string></property>
+</widget></item>
+</layout></item>
+<item><layout class="QHBoxLayout" name="layout150">
+<property name="spacing"><number>8</number></property>
+<property name="leftMargin"><number>0</number></property>
+<property name="topMargin"><number>0</number></property>
+<property name="rightMargin"><number>0</number></property>
+<property name="bottomMargin"><number>0</number></property>
+<item><widget class="QPushButton" name="useProfileButton">
+<property name="text"><string>Use my profile</string></property>
+</widget></item>
+<item><widget class="QPushButton" name="logWeightButton">
+<property name="text"><string>Log this weight today</string></property>
+<property name="variant" stdset="0"><string>primary</string></property>
+</widget></item>
+<item><spacer name="spacer183"><property name="orientation"><enum>Qt::Horizontal</enum></property><property name="sizeHint" stdset="0"><size><width>40</width><height>20</height></size></property></spacer></item>
+</layout></item>
+<item><widget class="QLabel" name="inputHint">
+<property name="text"><string></string></property>
+<property name="wordWrap"><bool>true</bool></property>
+<property name="role" stdset="0"><string>small</string></property>
+</widget></item>
+</layout>
+</widget>
+<widget class="Card" name="resultCard">
+<layout class="QVBoxLayout" name="layout158">
+<property name="spacing"><number>10</number></property>
+<property name="leftMargin"><number>16</number></property>
+<property name="topMargin"><number>14</number></property>
+<property name="rightMargin"><number>16</number></property>
+<property name="bottomMargin"><number>16</number></property>
+<item><layout class="QHBoxLayout" name="layout157">
+<property name="spacing"><number>8</number></property>
+<property name="leftMargin"><number>0</number></property>
+<property name="topMargin"><number>0</number></property>
+<property name="rightMargin"><number>0</number></property>
+<property name="bottomMargin"><number>0</number></property>
+<item><widget class="QLabel" name="qLabel156">
+<property name="text"><string>Your BMI</string></property>
+<property name="role" stdset="0"><string>h2</string></property>
+</widget></item>
+<item><spacer name="spacer184"><property name="orientation"><enum>Qt::Horizontal</enum></property><property name="sizeHint" stdset="0"><size><width>40</width><height>20</height></size></property></spacer></item>
+</layout></item>
+<item><layout class="QHBoxLayout" name="layout155">
+<property name="spacing"><number>8</number></property>
+<property name="leftMargin"><number>0</number></property>
+<property name="topMargin"><number>0</number></property>
+<property name="rightMargin"><number>0</number></property>
+<property name="bottomMargin"><number>0</number></property>
+<item><layout class="QVBoxLayout" name="layout154">
+<property name="spacing"><number>6</number></property>
+<property name="leftMargin"><number>0</number></property>
+<property name="topMargin"><number>0</number></property>
+<property name="rightMargin"><number>0</number></property>
+<property name="bottomMargin"><number>0</number></property>
+<item><widget class="QLabel" name="bmiValue">
+<property name="text"><string>-</string></property>
+<property name="role" stdset="0"><string>bigvalue</string></property>
+</widget></item>
+<item><widget class="QLabel" name="bmiCategory">
+<property name="text"><string></string></property>
+<property name="alignment"><set>Qt::AlignLeft</set></property>
+<property name="tone" stdset="0"><string>neutral</string></property>
+</widget></item>
+</layout></item>
+<item><spacer name="spacer185"><property name="orientation"><enum>Qt::Horizontal</enum></property><property name="sizeHint" stdset="0"><size><width>40</width><height>20</height></size></property></spacer></item>
+</layout></item>
+<item><widget class="BmiScale" name="scale">
+</widget></item>
+<item><widget class="QLabel" name="rangeLabel">
+<property name="text"><string></string></property>
+<property name="wordWrap"><bool>true</bool></property>
+<property name="role" stdset="0"><string>h3</string></property>
+</widget></item>
+<item><widget class="QLabel" name="diffLabel">
+<property name="text"><string></string></property>
+<property name="wordWrap"><bool>true</bool></property>
+<property name="role" stdset="0"><string>muted</string></property>
+</widget></item>
+<item><widget class="QLabel" name="adviceLabel">
+<property name="text"><string></string></property>
+<property name="wordWrap"><bool>true</bool></property>
+<property name="role" stdset="0"><string>muted</string></property>
+</widget></item>
+</layout>
+</widget>
+</widget></item>
+<item><widget class="ResponsiveGrid" name="lowerGrid">
+<property name="minItemWidth"><number>430</number></property>
+<property name="gap"><number>14</number></property>
+<widget class="Card" name="trendCard">
+<property name="gridSpan" stdset="0"><number>2</number></property>
+<layout class="QVBoxLayout" name="layout161">
+<property name="spacing"><number>10</number></property>
+<property name="leftMargin"><number>16</number></property>
+<property name="topMargin"><number>14</number></property>
+<property name="rightMargin"><number>16</number></property>
+<property name="bottomMargin"><number>16</number></property>
+<item><layout class="QHBoxLayout" name="layout160">
+<property name="spacing"><number>8</number></property>
+<property name="leftMargin"><number>0</number></property>
+<property name="topMargin"><number>0</number></property>
+<property name="rightMargin"><number>0</number></property>
+<property name="bottomMargin"><number>0</number></property>
+<item><widget class="QLabel" name="qLabel159">
+<property name="text"><string>BMI over time</string></property>
+<property name="role" stdset="0"><string>h2</string></property>
+</widget></item>
+<item><spacer name="spacer186"><property name="orientation"><enum>Qt::Horizontal</enum></property><property name="sizeHint" stdset="0"><size><width>40</width><height>20</height></size></property></spacer></item>
+</layout></item>
+<item><widget class="LineChart" name="trendChart">
+<property name="minimumSize"><size><width>0</width><height>240</height></size></property>
+</widget></item>
+<item><widget class="EmptyState" name="trendEmpty">
+</widget></item>
+</layout>
+</widget>
+<widget class="Card" name="refCard">
+<property name="gridSpan" stdset="0"><number>2</number></property>
+<layout class="QVBoxLayout" name="layout174">
+<property name="spacing"><number>10</number></property>
+<property name="leftMargin"><number>16</number></property>
+<property name="topMargin"><number>14</number></property>
+<property name="rightMargin"><number>16</number></property>
+<property name="bottomMargin"><number>16</number></property>
+<item><layout class="QHBoxLayout" name="layout173">
+<property name="spacing"><number>8</number></property>
+<property name="leftMargin"><number>0</number></property>
+<property name="topMargin"><number>0</number></property>
+<property name="rightMargin"><number>0</number></property>
+<property name="bottomMargin"><number>0</number></property>
+<item><widget class="QLabel" name="qLabel172">
+<property name="text"><string>BMI categories</string></property>
+<property name="role" stdset="0"><string>h2</string></property>
+</widget></item>
+<item><spacer name="spacer187"><property name="orientation"><enum>Qt::Horizontal</enum></property><property name="sizeHint" stdset="0"><size><width>40</width><height>20</height></size></property></spacer></item>
+</layout></item>
+<item><layout class="QGridLayout" name="layout170" columnstretch="1,1">
+<property name="spacing"><number>12</number></property>
+<property name="leftMargin"><number>0</number></property>
+<property name="topMargin"><number>0</number></property>
+<property name="rightMargin"><number>0</number></property>
+<property name="bottomMargin"><number>0</number></property>
+<item row="0" column="0"><widget class="QLabel" name="qLabel162">
+<property name="text"><string>Below 18.5</string></property>
+<property name="role" stdset="0"><string>muted</string></property>
+</widget></item>
+<item row="0" column="1"><widget class="QLabel" name="qLabel163">
+<property name="text"><string>Underweight</string></property>
+<property name="tone" stdset="0"><string>info</string></property>
+</widget></item>
+<item row="1" column="0"><widget class="QLabel" name="qLabel164">
+<property name="text"><string>18.5 - 24.9</string></property>
+<property name="role" stdset="0"><string>muted</string></property>
+</widget></item>
+<item row="1" column="1"><widget class="QLabel" name="qLabel165">
+<property name="text"><string>Healthy weight</string></property>
+<property name="tone" stdset="0"><string>success</string></property>
+</widget></item>
+<item row="2" column="0"><widget class="QLabel" name="qLabel166">
+<property name="text"><string>25 - 29.9</string></property>
+<property name="role" stdset="0"><string>muted</string></property>
+</widget></item>
+<item row="2" column="1"><widget class="QLabel" name="qLabel167">
+<property name="text"><string>Overweight</string></property>
+<property name="tone" stdset="0"><string>warning</string></property>
+</widget></item>
+<item row="3" column="0"><widget class="QLabel" name="qLabel168">
+<property name="text"><string>30 and above</string></property>
+<property name="role" stdset="0"><string>muted</string></property>
+</widget></item>
+<item row="3" column="1"><widget class="QLabel" name="qLabel169">
+<property name="text"><string>Obesity</string></property>
+<property name="tone" stdset="0"><string>danger</string></property>
+</widget></item>
+</layout></item>
+<item><widget class="QLabel" name="qLabel171">
+<property name="text"><string>BMI is a screening tool. It doesn't distinguish muscle from fat, so athletes and older adults may read differently.</string></property>
+<property name="wordWrap"><bool>true</bool></property>
+<property name="role" stdset="0"><string>small</string></property>
+</widget></item>
+</layout>
+</widget>
+</widget></item>
+<item><spacer name="spacer188"><property name="orientation"><enum>Qt::Vertical</enum></property><property name="sizeHint" stdset="0"><size><width>20</width><height>40</height></size></property></spacer></item>
+</layout>
+</widget>
+</widget></item>
+</layout>
+</widget>
+ <customwidgets>
+<customwidget><class>BmiScale</class><extends>QWidget</extends><header>ui/components/BmiScale.h</header></customwidget>
+<customwidget><class>Card</class><extends>QFrame</extends><header>ui/components/Card.h</header><container>1</container></customwidget>
+<customwidget><class>EmptyState</class><extends>QWidget</extends><header>ui/components/Card.h</header></customwidget>
+<customwidget><class>LineChart</class><extends>QWidget</extends><header>ui/components/LineChart.h</header></customwidget>
+<customwidget><class>ResponsiveGrid</class><extends>QWidget</extends><header>ui/components/ResponsiveGrid.h</header><container>1</container></customwidget>
+</customwidgets>
+ <resources/>
+ <connections/>
+</ui>
